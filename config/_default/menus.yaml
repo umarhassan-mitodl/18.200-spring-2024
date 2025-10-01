@@ -1,0 +1,29 @@
+leftnav:
+- identifier: 77370763-924e-4fef-a3d5-25d31f8904c2
+  name: Syllabus
+  pageRef: /pages/syllabus
+  weight: 10
+- identifier: 0082a173-b85f-40ef-98ab-2d48b356d9b2
+  name: Calendar
+  pageRef: /pages/calendar
+  weight: 20
+- identifier: 70c75d25-3fa2-435b-9571-256f33e39cb5
+  name: Lecture Notes
+  pageRef: /lists/lecture-notes
+  weight: 30
+- identifier: 19ddb44f-4b86-419c-9ddb-85d4a1a4c758
+  name: Recitations
+  pageRef: /pages/recitations
+  weight: 40
+- identifier: 44bfc2fa-c5a2-4b2f-b4d9-23bcaef4b209
+  name: Assignments
+  pageRef: /lists/assignments
+  weight: 50
+- identifier: 933684ef-7949-40df-b7c9-00f521a90efa
+  name: Quizzes
+  pageRef: /lists/quizzes
+  weight: 60
+- identifier: a253027b-e665-40af-9657-afecad3e3d8a
+  name: Writing Resources
+  pageRef: /pages/writing-resources
+  weight: 70
